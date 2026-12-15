@@ -7,10 +7,10 @@ export function renderStickyConversionBar(): string {
     >
       <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
         <div class="flex items-center gap-3">
-          <span class="w-2.5 h-2.5 rounded-full bg-primary animate-ping shrink-0 hidden sm:block"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse shrink-0 hidden sm:block"></span>
           <div class="flex flex-col sm:flex-row sm:items-center sm:gap-2">
-            <span class="font-sans text-xs sm:text-sm font-bold text-on-surface">Diagnóstico Estratégico Gratuito:</span>
-            <span class="text-xs text-primary font-bold">Apenas 4 vagas disponíveis para esta semana</span>
+            <span class="font-sans text-xs sm:text-sm font-bold text-on-surface">Desenvolvimento de Líderes &amp; Equipes:</span>
+            <span class="text-xs text-primary font-bold">Agende seu diagnóstico inicial gratuito</span>
           </div>
         </div>
 
@@ -20,7 +20,7 @@ export function renderStickyConversionBar(): string {
             class="px-4 sm:px-6 py-2 sm:py-2.5 rounded-xl bg-primary-container text-on-primary font-sans text-xs sm:text-sm font-bold hover:bg-primary transition-all shadow-md flex items-center gap-1.5"
             data-nav
           >
-            <span>Garantir Minha Vaga</span>
+            <span>Agendar Diagnóstico</span>
             <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
           </a>
           <button 

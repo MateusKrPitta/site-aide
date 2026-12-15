@@ -1,3 +1,6 @@
+import magaliSobreImg from '../assets/images/magali-sobre.jpg';
+import sedeAideImg from '../assets/images/sede-aide.jpg';
+
 export function renderAboutFounder(): string {
   return `
     <section class="py-16 lg:py-24 bg-surface-container-low relative overflow-hidden" id="sobre-a-aide">
@@ -8,16 +11,16 @@ export function renderAboutFounder(): string {
           <div class="lg:col-span-5 relative">
             <div class="relative z-10 rounded-3xl overflow-hidden shadow-xl bg-surface border border-outline-variant/30">
               <img 
-                src="https://lh3.googleusercontent.com/aida/AEtjO1Vuq6pXWfppCxVxaVXonaEBMugaZtvLEqfDCUAhVKs34fukd_madogYsUyN77iTtXSDAjmZtWjJqL5K9N1DZFktEH41hsXXkTLf0e9oHyeTVtM9t94sApihYPtiJY_d66HkPwCXsfg2j0cJ2-vxSYJ_Hbhd6fLtPRdMFPLOVj07jNg2d_VR8romMSs0qNSSXZEIGHmnwyUssRXP-A8xduPlIEVVAVLhc3-9QYUsY4z4pPMW2pSVoYoilA" 
+                src="${magaliSobreImg}" 
                 alt="Magali Aidê Sehn Abrão" 
-                class="w-full h-auto object-cover"
+                class="w-full h-[460px] sm:h-[520px] object-cover object-top"
               />
             </div>
             
             <!-- Overlapping Headquarters preview -->
             <div class="absolute -bottom-8 -right-6 z-20 w-40 sm:w-48 h-40 sm:h-48 rounded-2xl overflow-hidden shadow-2xl hidden sm:block border-4 border-surface">
               <img 
-                src="https://lh3.googleusercontent.com/aida/AEtjO1U_CMY51BYe6e_gGFbGBlXc-TGN0ULCGejGy-etNolXsslxLkfey3W3eX5DStSORTB1dtfYtZGzhbY9Zd1It_WHtPelcmVaEU339YMzhWUvPdMu43Z4Oprt-nGQ7pXb5qH5OZrtvADRo_WXCiaF9_KCT7_T3B39567KxritHT88Hc5fPwpd3vKOtYdTfeWNvoLx9t-gZ5iuwAaIDIbc4moeLYMO9tWLPeInYBXtxkfM2Gw2VqA7rNsYsiY" 
+                src="${sedeAideImg}" 
                 alt="Aidê Soluções Sede" 
                 class="w-full h-full object-cover"
               />

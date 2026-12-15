@@ -11,12 +11,12 @@ export function renderFooter(): string {
             <div class="flex items-center">
               <img 
                 src="/logo.png" 
-                alt="Aidê Sehn Sites" 
+                alt="Aidê Soluções Empresariais" 
                 class="h-12 w-auto object-contain"
               />
             </div>
             <p class="font-body text-xs sm:text-sm text-on-surface-variant max-w-sm leading-relaxed">
-              Transformando a gestão e o potencial da sua empresa com inteligência estratégica, governança e aceleração mercadológica.
+              Desenvolvimento Humano e Organizacional, formação de líderes, capacitação de equipes e soluções complementares para empresas, clínicas e agronegócio.
             </p>
             <div class="flex items-center gap-3 pt-2">
               <a href="https://www.instagram.com/aidetreinamentospalestras/" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary-container hover:text-on-primary transition-all duration-200" aria-label="Instagram">
@@ -33,14 +33,14 @@ export function renderFooter(): string {
 
           <!-- Col 2: Solutions Links -->
           <div class="lg:col-span-2 flex flex-col gap-3">
-            <span class="font-sans text-xs font-bold uppercase tracking-widest text-primary">Soluções &amp; Pilares</span>
+            <span class="font-sans text-xs font-bold uppercase tracking-widest text-primary">Soluções &amp; Serviços</span>
             <ul class="flex flex-col gap-2 font-body text-xs sm:text-sm text-on-surface-variant">
-              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Marketing Digital</a></li>
-              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>DHO &amp; Pessoas</a></li>
-              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Gestão de Vendas</a></li>
-              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Finanças &amp; Caixa</a></li>
-              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Desenvolvimento Web</a></li>
-              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Tráfego Pago</a></li>
+              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Líderes &amp; Equipes (DHO)</a></li>
+              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Clínicas &amp; Saúde</a></li>
+              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Mentorias Executivas</a></li>
+              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Cursos &amp; Palestras</a></li>
+              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Extras: Finanças &amp; Vendas</a></li>
+              <li><a href="#solucoes-servicos" class="hover:text-primary transition-colors" data-nav>Extras: Marketing &amp; Sites</a></li>
             </ul>
           </div>
 
@@ -94,7 +94,7 @@ export function renderFooter(): string {
 
         <!-- Footer Bottom -->
         <div class="border-t border-outline-variant/20 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-xs sm:text-sm text-on-surface-variant">
-          <p>© 2025-2026 Aidê Soluções Digitais Empresariais e Rurais. Todos os direitos reservados.</p>
+          <p>© 2025-2026 Aidê Soluções Empresariais e Rurais • Desenvolvimento Humano &amp; Organizacional. Todos os direitos reservados.</p>
           <div class="flex items-center gap-6">
             <a href="#inicio" class="hover:text-primary transition-colors" data-nav>Privacidade</a>
             <a href="#inicio" class="hover:text-primary transition-colors" data-nav>Termos de Uso</a>

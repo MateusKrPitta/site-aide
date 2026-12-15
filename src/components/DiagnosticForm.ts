@@ -2,13 +2,17 @@ import { Toast } from './Toast';
 import { applyInputMasks } from '../utils/masks';
 
 export function renderDiagnosticForm(): string {
-  const pills = [
-    { title: 'Marketing Digital', desc: 'Posicionamento & Branding' },
-    { title: 'DHO & Pessoas', desc: 'Equipes & Liderança' },
-    { title: 'Vendas & Fechamento', desc: 'Metas & Conversão' },
-    { title: 'Finanças & Caixa', desc: 'Margens & Controladoria' },
-    { title: 'Sites de Alta Conversão', desc: 'Landing Pages & E-commerce' },
-    { title: 'Tráfego Pago & ROI', desc: 'Google & Meta Ads' }
+  const corePills = [
+    { id: 'qualificacao-de-lideres', title: 'Líderes & Equipes (DHO)', desc: 'Cultura, Soft Skills & Clima' },
+    { id: 'saude-clinicas-hospitais', title: 'Clínicas & Saúde', desc: 'Atendimento Humanizado' },
+    { id: 'mentorias', title: 'Mentoria Executiva 1:1', desc: 'Acompanhamento com Magali' },
+    { id: 'palestras-e-cursos', title: 'Cursos & Palestras', desc: 'Formação & In-Company' }
+  ];
+
+  const extraPills = [
+    { id: 'gestao-financeira-vendas', title: 'Finanças & Vendas', desc: 'Extra • Caixa & Comercial' },
+    { id: 'marketing-digital', title: 'Marketing Digital', desc: 'Extra • Marca & Redes' },
+    { id: 'sites-e-lojas', title: 'Sites & Lojas Virtuais', desc: 'Extra • Presença Web' }
   ];
 
   return `
@@ -20,16 +24,16 @@ export function renderDiagnosticForm(): string {
           <div class="lg:col-span-5 flex flex-col justify-between">
             <div>
               <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-primary text-on-primary font-sans text-xs font-bold uppercase tracking-widest mb-4 shadow-sm">
-                <span class="w-2 h-2 rounded-full bg-secondary-container animate-ping"></span>
-                <span>Análise Gratuita de Mercado</span>
+                <span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+                <span>Diagnóstico Inicial Gratuito</span>
               </span>
               
               <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl text-on-surface mb-4 leading-tight font-bold">
-                Receba um Plano Estratégico Sob Medida para o Seu Negócio
+                Vamos Fortalecer Seus Líderes e Sua Equipe?
               </h2>
               
               <p class="font-body text-sm sm:text-base text-on-surface-variant mb-6 leading-relaxed">
-                Preencha os dados e receba uma avaliação preliminar de gargalos operacionais, presença digital e oportunidades imediatas de faturamento.
+                Conte brevemente o momento da sua empresa ou clínica. Fazemos uma escuta inicial gratuita para recomendar o programa ideal — e, se precisar, incluir serviços complementares.
               </p>
 
               <!-- Benefits List -->
@@ -38,26 +42,26 @@ export function renderDiagnosticForm(): string {
                   <div class="w-6 h-6 rounded-full bg-primary-container/20 text-primary flex items-center justify-center shrink-0">
                     <span class="material-symbols-outlined text-[16px]">verified</span>
                   </div>
-                  <span>Avaliação conduzida por consultores especialistas seniores</span>
+                  <span>Avaliação conduzida diretamente pela equipe da Magali Aidê</span>
                 </div>
                 <div class="flex items-center gap-2.5">
                   <div class="w-6 h-6 rounded-full bg-primary-container/20 text-primary flex items-center justify-center shrink-0">
                     <span class="material-symbols-outlined text-[16px]">verified</span>
                   </div>
-                  <span>Sem custo e sem qualquer compromisso de contratação</span>
+                  <span>Proposta 100% personalizada à cultura da sua empresa</span>
                 </div>
                 <div class="flex items-center gap-2.5">
                   <div class="w-6 h-6 rounded-full bg-primary-container/20 text-primary flex items-center justify-center shrink-0">
                     <span class="material-symbols-outlined text-[16px]">verified</span>
                   </div>
-                  <span>Retorno comercial expresso em até 15 minutos via WhatsApp</span>
+                  <span>Retorno ágil via WhatsApp ou em até 24h úteis</span>
                 </div>
               </div>
 
               <!-- Quick direct cards -->
               <div class="space-y-3">
                 <a 
-                  href="https://wa.me/5567996763435?text=Olá!%20Gostaria%20de%20solicitar%20um%20diagnóstico%20comercial%20prioritário." 
+                  href="https://wa.me/5567996763435?text=Olá,%20Magali!%20Gostaria%20de%20agendar%20um%20diagnóstico%20inicial%20para%20desenvolvimento%20de%20líderes%20e%20equipes." 
                   target="_blank" 
                   rel="noopener" 
                   class="flex items-center gap-3.5 p-3.5 px-4 rounded-2xl bg-surface-container-lowest hover:bg-secondary-container transition-all shadow-sm group border border-outline-variant/20"
@@ -66,7 +70,7 @@ export function renderDiagnosticForm(): string {
                     <span class="material-symbols-outlined text-[20px]">chat</span>
                   </div>
                   <div>
-                    <span class="text-[11px] text-on-surface-variant block">Plantão Comercial Direto</span>
+                    <span class="text-[11px] text-on-surface-variant block">Atendimento Direto no WhatsApp</span>
                     <span class="font-sans text-sm sm:text-base font-bold text-on-surface group-hover:text-primary transition-colors">(67) 99676-3435</span>
                   </div>
                 </a>
@@ -76,8 +80,8 @@ export function renderDiagnosticForm(): string {
                     <span class="material-symbols-outlined text-[20px]">location_on</span>
                   </div>
                   <div>
-                    <span class="text-[11px] text-on-surface-variant block">Sede Presencial</span>
-                    <span class="font-body text-xs text-on-surface font-medium">Nova Andradina - MS (Atendimento Nacional)</span>
+                    <span class="text-[11px] text-on-surface-variant block">Sede Presencial &amp; Online</span>
+                    <span class="font-body text-xs text-on-surface font-medium">Nova Andradina - MS • Atendimento Nacional</span>
                   </div>
                 </div>
               </div>
@@ -85,7 +89,7 @@ export function renderDiagnosticForm(): string {
 
             <div class="pt-6">
               <span class="text-[11px] text-on-surface-variant font-medium">
-                🔒 Ambiente Seguro com Criptografia e Proteção LGPD.
+                🔒 Atendimento confidencial com proteção LGPD.
               </span>
             </div>
           </div>
@@ -96,27 +100,48 @@ export function renderDiagnosticForm(): string {
             <!-- Step Indicator -->
             <div class="mb-6 pb-4 border-b border-outline-variant/20 flex items-center justify-between">
               <div>
-                <span class="text-xs font-bold text-primary uppercase tracking-wider font-sans">Passo Único de Diagnóstico</span>
-                <h3 class="font-sans text-lg font-bold text-on-surface">Monte o seu Diagnóstico Sob Medida</h3>
+                <span class="text-xs font-bold text-primary uppercase tracking-wider font-sans">Diagnóstico Sob Medida</span>
+                <h3 class="font-sans text-lg font-bold text-on-surface">Selecione o Foco da Sua Empresa</h3>
               </div>
-              <span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-sans text-xs font-bold">100% Gratuito</span>
+              <span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-sans text-xs font-bold">Sem Compromisso</span>
             </div>
 
             <form class="space-y-5" id="diagnostic-form-element">
               
-              <!-- Multi-Pill Selection Step -->
+              <!-- Core Pillars Selection -->
               <div>
-                <label class="block font-sans text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-2">
-                  1. Quais Soluções Você Deseja Avaliar? (Selecione uma ou mais)
+                <label class="block font-sans text-xs font-bold uppercase tracking-wider text-primary mb-2">
+                  1. Foco Principal: Desenvolvimento Humano &amp; Liderança
                 </label>
-                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="solution-pills-container">
-                  ${pills.map(p => `
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  ${corePills.map(p => `
                     <button 
                       type="button" 
                       class="solution-pill-btn p-3 rounded-2xl bg-surface-container text-on-surface font-sans text-left hover:bg-secondary-container transition-all duration-200 border border-outline-variant/30 flex flex-col justify-between"
                       data-pill="${p.title}"
+                      data-solution-id="${p.id}"
                     >
                       <span class="text-xs font-bold text-on-surface block leading-tight mb-1">${p.title}</span>
+                      <span class="text-[10px] text-on-surface-variant block leading-none opacity-80">${p.desc}</span>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Extra Services Selection -->
+              <div>
+                <label class="block font-sans text-[11px] font-bold uppercase tracking-wider text-on-surface-variant mb-2">
+                  2. Serviços Extras Complementares (Opcional)
+                </label>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                  ${extraPills.map(p => `
+                    <button 
+                      type="button" 
+                      class="solution-pill-btn p-2.5 rounded-xl bg-surface-container text-on-surface font-sans text-left hover:bg-secondary-container transition-all duration-200 border border-outline-variant/30 flex flex-col justify-between"
+                      data-pill="${p.title}"
+                      data-solution-id="${p.id}"
+                    >
+                      <span class="text-xs font-bold text-on-surface block leading-tight mb-0.5">${p.title}</span>
                       <span class="text-[10px] text-on-surface-variant block leading-none opacity-80">${p.desc}</span>
                     </button>
                   `).join('')}
@@ -133,7 +158,7 @@ export function renderDiagnosticForm(): string {
                     type="text" 
                     id="form-nome" 
                     class="w-full h-12 px-4 rounded-xl bg-surface-container-low text-on-surface font-body text-sm border border-transparent focus:border-primary focus:bg-surface-container-lowest focus:ring-4 focus:ring-primary/10 outline-none transition-all" 
-                    placeholder="Ex: João da Silva" 
+                    placeholder="Ex: Maria Oliveira" 
                     required 
                   />
                 </div>
@@ -145,7 +170,7 @@ export function renderDiagnosticForm(): string {
                     type="email" 
                     id="form-email" 
                     class="w-full h-12 px-4 rounded-xl bg-surface-container-low text-on-surface font-body text-sm border border-transparent focus:border-primary focus:bg-surface-container-lowest focus:ring-4 focus:ring-primary/10 outline-none transition-all" 
-                    placeholder="joao@suaempresa.com.br" 
+                    placeholder="contato@suaempresa.com.br" 
                     required 
                   />
                 </div>
@@ -177,14 +202,14 @@ export function renderDiagnosticForm(): string {
                   />
                 </div>
                 <div>
-                  <label class="block font-sans text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-1" for="form-cpf">
-                    CPF / CNPJ (Opcional)
+                  <label class="block font-sans text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-1" for="form-empresa">
+                    Empresa / Clínica (Opcional)
                   </label>
                   <input 
                     type="text" 
-                    id="form-cpf" 
+                    id="form-empresa" 
                     class="w-full h-12 px-4 rounded-xl bg-surface-container-low text-on-surface font-body text-sm border border-transparent focus:border-primary focus:bg-surface-container-lowest focus:ring-4 focus:ring-primary/10 outline-none transition-all" 
-                    placeholder="00.000.000/0001-00" 
+                    placeholder="Nome da empresa" 
                   />
                 </div>
               </div>
@@ -192,12 +217,12 @@ export function renderDiagnosticForm(): string {
               <!-- Challenges Textarea -->
               <div>
                 <label class="block font-sans text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-1" for="form-desafios">
-                  Qual o Principal Desafio que Você Quer Superar? (Opcional)
+                  Qual o Principal Desafio com Sua Equipe ou Liderança Hoje? (Opcional)
                 </label>
                 <textarea 
                   id="form-desafios" 
                   class="w-full p-3.5 rounded-xl bg-surface-container-low text-on-surface font-body text-sm border border-transparent focus:border-primary focus:bg-surface-container-lowest focus:ring-4 focus:ring-primary/10 outline-none transition-all resize-none" 
-                  placeholder="Ex: Quero um site moderno que gere orçamentos no WhatsApp, treinar meu time de vendas e organizar o fluxo de caixa..." 
+                  placeholder="Ex: Quero desenvolver meus líderes, melhorar o atendimento da equipe e reduzir conflitos internos..." 
                   rows="2"
                 ></textarea>
               </div>
@@ -208,11 +233,11 @@ export function renderDiagnosticForm(): string {
                   type="submit" 
                   class="w-full py-4 rounded-xl bg-primary-container text-on-primary font-sans text-base font-bold hover:bg-primary transition-all shadow-featured flex items-center justify-center gap-2 group hover:scale-[1.01]"
                 >
-                  <span>Solicitar Diagnóstico Estratégico Imediato</span>
+                  <span>Solicitar Diagnóstico Gratuito</span>
                   <span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
                 </button>
                 <p class="text-xs text-center text-on-surface-variant">
-                  ✅ Retorno prioritário em até 15 minutos em horário comercial via WhatsApp.
+                  ✅ Retorno rápido via WhatsApp em horário comercial ou em até 24h úteis.
                 </p>
               </div>
 
@@ -225,17 +250,27 @@ export function renderDiagnosticForm(): string {
 }
 
 export function initDiagnosticFormEvents(): void {
-  // Apply Phone and CPF/CNPJ automatic masks
+  // Apply Phone mask (CPF/CNPJ field is now Company Name so we only mask phone)
   applyInputMasks();
 
-  document.querySelectorAll('.solution-pill-btn').forEach(pill => {
+  document.querySelectorAll<HTMLElement>('.solution-pill-btn').forEach(pill => {
     pill.addEventListener('click', (e) => {
       const btn = e.currentTarget as HTMLElement;
-      btn.classList.toggle('bg-primary-container');
-      btn.classList.toggle('text-on-primary');
-      btn.classList.toggle('bg-surface-container');
-      btn.classList.toggle('text-on-surface');
-      btn.classList.toggle('border-primary');
+      const isSelected = btn.classList.toggle('bg-primary-container');
+      btn.classList.toggle('text-on-primary', isSelected);
+      btn.classList.toggle('border-primary', isSelected);
+      btn.classList.toggle('bg-surface-container', !isSelected);
+      btn.classList.toggle('text-on-surface', !isSelected);
+
+      btn.querySelectorAll('span').forEach((s, idx) => {
+        if (isSelected) {
+          s.classList.remove('text-on-surface', 'text-on-surface-variant');
+          s.classList.add('text-on-primary');
+        } else {
+          s.classList.remove('text-on-primary');
+          s.classList.add(idx === 0 ? 'text-on-surface' : 'text-on-surface-variant');
+        }
+      });
     });
   });
 
@@ -247,22 +282,23 @@ export function initDiagnosticFormEvents(): void {
     const emailInput = (document.getElementById('form-email') as HTMLInputElement)?.value || '';
     const phoneInput = (document.getElementById('form-celular') as HTMLInputElement)?.value || '';
     const cityInput = (document.getElementById('form-cidade') as HTMLInputElement)?.value || '';
+    const companyInput = (document.getElementById('form-empresa') as HTMLInputElement)?.value || '';
     const challengesInput = (document.getElementById('form-desafios') as HTMLTextAreaElement)?.value || '';
 
     const selectedPills: string[] = [];
     document.querySelectorAll('.solution-pill-btn.bg-primary-container').forEach(p => {
-      const text = p.querySelector('span')?.textContent?.trim() || '';
+      const text = p.getAttribute('data-pill') || '';
       if (text) selectedPills.push(text);
     });
 
-    const solutionsText = selectedPills.length > 0 ? selectedPills.join(', ') : 'Ecossistema Geral';
+    const solutionsText = selectedPills.length > 0 ? selectedPills.join(', ') : 'Desenvolvimento Humano, Líderes & Equipes';
 
-    Toast.show('Solicitação enviada com sucesso! Abrindo seu atendimento prioritário no WhatsApp...', 'success', 5000);
+    Toast.show('Solicitação enviada! Abrindo atendimento no WhatsApp da Aidê...', 'success', 5000);
 
     const formattedMsg = encodeURIComponent(
-      `Olá! Meu nome é ${nameInput} (${cityInput}).\n` +
-      `Gostaria do Diagnóstico Estratégico Gratuito da Aidê para: ${solutionsText}.\n` +
-      (challengesInput ? `Principal objetivo: ${challengesInput}\n` : '') +
+      `Olá, Magali! Meu nome é ${nameInput}${companyInput ? ` (${companyInput})` : ''} - ${cityInput}.\n` +
+      `Gostaria do Diagnóstico Inicial Gratuito da Aidê com foco em: ${solutionsText}.\n` +
+      (challengesInput ? `Principal desafio hoje: ${challengesInput}\n` : '') +
       `E-mail: ${emailInput} | WhatsApp: ${phoneInput}`
     );
 
@@ -271,9 +307,13 @@ export function initDiagnosticFormEvents(): void {
     }, 600);
 
     form.reset();
-    document.querySelectorAll('.solution-pill-btn.bg-primary-container').forEach(p => {
+    document.querySelectorAll<HTMLElement>('.solution-pill-btn.bg-primary-container').forEach(p => {
       p.classList.remove('bg-primary-container', 'text-on-primary', 'border-primary');
       p.classList.add('bg-surface-container', 'text-on-surface');
+      p.querySelectorAll('span').forEach((s, idx) => {
+        s.classList.remove('text-on-primary');
+        s.classList.add(idx === 0 ? 'text-on-surface' : 'text-on-surface-variant');
+      });
     });
   });
 }

@@ -1,7 +1,6 @@
 import { renderNavbar, initNavbarEvents } from './components/Navbar';
 import { renderHero } from './components/Hero';
 import { renderProblemSolution } from './components/ProblemSolution';
-import { renderConversionCalculator, initConversionCalculatorEvents } from './components/ConversionCalculator';
 import { renderServicesGrid, initServicesEvents } from './components/ServicesGrid';
 import { renderHowItWorks } from './components/HowItWorks';
 import { renderAboutFounder } from './components/AboutFounder';
@@ -51,11 +50,10 @@ export class AppRouter {
     } else if (mainSectionHash === '#contato') {
       contentHtml = renderContactPage();
     } else {
-      // High-Converting Landing Page Funnel
+      // Focused Human Development & Leadership Landing Funnel
       contentHtml = `
         ${renderHero()}
         ${renderProblemSolution()}
-        ${renderConversionCalculator()}
         ${renderServicesGrid()}
         ${renderHowItWorks()}
         ${renderAboutFounder()}
@@ -81,7 +79,6 @@ export class AppRouter {
     initServicesEvents();
     initDiagnosticFormEvents();
     initFooterEvents();
-    initConversionCalculatorEvents();
     initFaqEvents();
     initStickyConversionBarEvents();
 
@@ -97,7 +94,7 @@ export class AppRouter {
     initMotionAnimations();
 
     // Smooth scroll for anchor routes
-    const anchorIds = ['como-funciona', 'solucoes', 'sobre-a-aide', 'depoimentos', 'palestras', 'diagnostico', 'por-que-a-aide', 'calculadora-roi', 'faq', 'hero'];
+    const anchorIds = ['como-funciona', 'solucoes', 'servicos-extras', 'sobre-a-aide', 'depoimentos', 'palestras', 'diagnostico', 'por-que-a-aide', 'faq', 'hero'];
     const currentId = mainSectionHash.replace('#', '');
 
     if (anchorIds.includes(currentId)) {

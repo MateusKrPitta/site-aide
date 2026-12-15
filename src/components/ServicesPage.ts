@@ -1,13 +1,13 @@
 import { SOLUTIONS_DATA } from '../data/services';
+import magaliAvatarImg from '../assets/images/magali-avatar.jpg';
+import serviceFallbackImg from '../assets/images/services/fallback.png';
 
 export function renderServicesPage(): string {
   const categories = [
     { id: 'all', label: 'Todos os Serviços', icon: 'grid_view' },
+    { id: 'Desenvolvimento Humano', label: 'Líderes, Equipes & Palestras', icon: 'groups' },
     { id: 'Saúde & Clínicas', label: 'Clínicas & Hospitais', icon: 'medical_services' },
-    { id: 'Presença & Marca', label: 'Marketing Digital', icon: 'campaign' },
-    { id: 'Desenvolvimento Humano', label: 'Palestras, Cursos & Mentorias', icon: 'groups' },
-    { id: 'Tecnologia & Web', label: 'Sites & E-commerce', icon: 'devices' },
-    { id: 'Finanças & Vendas', label: 'Finanças & Vendas', icon: 'account_balance' }
+    { id: 'Serviços Extras', label: 'Serviços Extras (Gestão & Digital)', icon: 'add_circle' }
   ];
 
   return `
@@ -22,16 +22,16 @@ export function renderServicesPage(): string {
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center w-full">
             <div class="lg:col-span-8 flex flex-col gap-4">
               <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container w-fit shadow-sm">
-                <span class="material-symbols-outlined text-[16px] text-primary">verified</span>
-                <span class="font-sans text-xs font-bold uppercase tracking-wider">Catálogo Oficial de Soluções</span>
+                <span class="material-symbols-outlined text-[16px] text-primary">groups</span>
+                <span class="font-sans text-xs font-bold uppercase tracking-wider">Foco em Pessoas + Serviços Extras</span>
               </div>
               
               <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-primary leading-tight font-bold tracking-tight">
-                Nossos Serviços Especializados
+                Nossas Soluções em Desenvolvimento Humano &amp; Apoio Empresarial
               </h1>
               
               <p class="font-body text-base sm:text-lg text-on-surface-variant max-w-3xl leading-relaxed">
-                Transformando a cultura, os processos e os resultados da sua empresa ou instituição de saúde! Soluções integradas com mais de uma década de autoridade e confiabilidade comprovadas.
+                Começamos pelo coração do seu negócio — desenvolvendo líderes, equipes e atendimento humanizado — e oferecemos serviços complementares em finanças, marketing e sites quando você precisa acelerar ainda mais.
               </p>
 
               <!-- Interactive Category Tabs -->
@@ -54,9 +54,9 @@ export function renderServicesPage(): string {
                 <div class="flex items-center gap-3">
                   <div class="relative">
                     <img 
-                      src="https://lh3.googleusercontent.com/aida/AEtjO1ViwN98phUipWTjs1h33CxD6eRCHKfODDHlTwvjYXY9Tea4syMLMdVIXw-Q4YHEhBxuZSy0q8lyPyVPnXPXY-Oc9Kl_hemejNMv2qE85dm3KDh_cNAXl94FaBgTUbPhRvvDtJM7eai-oWbbGKALqCCaNuYTHNbycEuxbCPvJ6ydIjzSQd4hKb2K7fh-4I1qUKRaIKWjsCwbzJprvNUf2VRv-fuQ0DkNAgWDDD-HSHZyoeiD_UYePSrhLw" 
+                      src="${magaliAvatarImg}" 
                       alt="Magali Aidê" 
-                      class="w-14 h-14 rounded-full object-cover shadow-md ring-2 ring-primary/20"
+                      class="w-14 h-14 rounded-full object-cover object-top bg-surface-container shadow-md ring-2 ring-primary/20"
                     />
                     <span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-green-500 rounded-full border-2 border-white"></span>
                   </div>
@@ -72,17 +72,17 @@ export function renderServicesPage(): string {
                     <span>Selecione para atendimento rápido:</span>
                   </p>
                   <div class="grid grid-cols-2 gap-1.5 pt-1">
+                    <a href="https://wa.me/5567996763435?text=Olá!%20Gostaria%20de%20uma%20proposta%20de%20Qualificação%20de%20Líderes%20e%20Equipes%20(DHO)." target="_blank" rel="noopener" class="p-2 rounded-lg bg-surface hover:bg-primary-container hover:text-on-primary transition-all text-center font-semibold text-[11px] text-on-surface border border-outline-variant/20 shadow-2xs">
+                      👥 Líderes &amp; Equipes
+                    </a>
                     <a href="https://wa.me/5567996763435?text=Olá!%20Gostaria%20de%20proposta%20de%20treinamento%20e%20atendimento%20humanizado%20para%20Clínicas%20e%20Hospitais." target="_blank" rel="noopener" class="p-2 rounded-lg bg-surface hover:bg-primary-container hover:text-on-primary transition-all text-center font-semibold text-[11px] text-on-surface border border-outline-variant/20 shadow-2xs">
                       🏥 Clínicas &amp; Saúde
                     </a>
-                    <a href="https://wa.me/5567996763435?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Marketing%20Digital%20e%20Redes%20Sociais." target="_blank" rel="noopener" class="p-2 rounded-lg bg-surface hover:bg-primary-container hover:text-on-primary transition-all text-center font-semibold text-[11px] text-on-surface border border-outline-variant/20 shadow-2xs">
-                      Marketing Digital
+                    <a href="https://wa.me/5567996763435?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Mentorias,%20Cursos%20e%20Palestras." target="_blank" rel="noopener" class="p-2 rounded-lg bg-surface hover:bg-primary-container hover:text-on-primary transition-all text-center font-semibold text-[11px] text-on-surface border border-outline-variant/20 shadow-2xs">
+                      🎤 Mentorias &amp; Cursos
                     </a>
-                    <a href="https://wa.me/5567996763435?text=Olá!%20Gostaria%20de%20proposta%20para%20Palestras%20e%20Cursos." target="_blank" rel="noopener" class="p-2 rounded-lg bg-surface hover:bg-primary-container hover:text-on-primary transition-all text-center font-semibold text-[11px] text-on-surface border border-outline-variant/20 shadow-2xs">
-                      Palestras &amp; Cursos
-                    </a>
-                    <a href="https://wa.me/5567996763435?text=Olá!%20Gostaria%20de%20orçar%20a%20Criação%20de%20Site%20ou%20Loja%20Virtual." target="_blank" rel="noopener" class="p-2 rounded-lg bg-surface hover:bg-primary-container hover:text-on-primary transition-all text-center font-semibold text-[11px] text-on-surface border border-outline-variant/20 shadow-2xs">
-                      Sites &amp; Lojas
+                    <a href="https://wa.me/5567996763435?text=Olá!%20Gostaria%20de%20conhecer%20os%20Serviços%20Extras%20(Finanças,%20Marketing%20e%20Sites)." target="_blank" rel="noopener" class="p-2 rounded-lg bg-surface hover:bg-primary-container hover:text-on-primary transition-all text-center font-semibold text-[11px] text-on-surface border border-outline-variant/20 shadow-2xs">
+                      ✨ Serviços Extras
                     </a>
                   </div>
                 </div>
@@ -198,9 +198,9 @@ export function renderServicesPage(): string {
                 <div class="relative overflow-hidden rounded-3xl shadow-lg border border-outline-variant/30 bg-surface-container-low group">
                   <div class="w-full aspect-square relative overflow-hidden bg-surface-container-low flex items-center justify-center">
                     <img 
-                      src="${s.imageUrl || 'https://aidesolucoes.com.br/wp-content/uploads/2024/09/4.png'}" 
+                      src="${s.imageUrl || serviceFallbackImg}" 
                       alt="${s.title}" 
-                      class="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-[1.02]"
+                      class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
                       loading="lazy"
                     />
                   </div>

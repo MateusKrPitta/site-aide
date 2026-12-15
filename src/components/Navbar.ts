@@ -2,11 +2,10 @@ import { NavRoute } from '../types';
 
 export const NAV_ROUTES: NavRoute[] = [
   { path: '#inicio', label: 'Início', isAnchor: true },
-  { path: '#solucoes-servicos', label: 'Soluções & Serviços' },
-  { path: '#como-funciona', label: 'Como Funciona', isAnchor: true },
+  { path: '#solucoes', label: 'Pessoas & Liderança', isAnchor: true },
+  { path: '#servicos-extras', label: 'Serviços Extras', isAnchor: true },
   { path: '#sobre-a-aide', label: 'Sobre a Aidê', isAnchor: true },
-  { path: '#depoimentos', label: 'Depoimentos', isAnchor: true },
-  { path: '#palestras', label: 'Palestras', isAnchor: true },
+  { path: '#solucoes-servicos', label: 'Todos os Serviços' },
   { path: '#contato', label: 'Contato' }
 ];
 
@@ -21,7 +20,7 @@ export function renderNavbar(currentPath = '#inicio'): string {
           <a href="#inicio" class="flex items-center group py-1" data-nav>
             <img 
               src="/logo.png" 
-              alt="Aidê Sehn Sites" 
+              alt="Aidê Soluções Empresariais" 
               class="h-10 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
             />
           </a>
@@ -49,9 +48,9 @@ export function renderNavbar(currentPath = '#inicio'): string {
               class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-lg bg-primary-container text-on-primary font-sans text-xs sm:text-sm font-semibold hover:bg-primary transition-all shadow-md group"
               data-nav
             >
-              <span class="w-2 h-2 rounded-full bg-secondary-container animate-ping"></span>
-              <span class="hidden sm:inline">Contratar Soluções</span>
-              <span class="sm:hidden">Contratar</span>
+              <span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+              <span class="hidden sm:inline">Agendar Diagnóstico</span>
+              <span class="sm:hidden">Diagnóstico</span>
               <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
             </a>
 

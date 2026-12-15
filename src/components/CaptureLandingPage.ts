@@ -1,5 +1,6 @@
 import { Toast } from './Toast';
 import { applyInputMasks } from '../utils/masks';
+import magaliAvatarImg from '../assets/images/magali-avatar.jpg';
 
 export function renderCaptureLandingPage(): string {
   return `
@@ -35,11 +36,11 @@ export function renderCaptureLandingPage(): string {
         </div>
       </header>
 
-      <!-- Urgency Strip - High Impact & Human Focus -->
+      <!-- Top Highlight Strip - Human Development Focus -->
       <div class="bg-gradient-to-r from-primary via-primary-container to-primary text-on-primary py-2.5 px-4 text-center text-xs sm:text-sm font-bold tracking-wide shadow-inner">
         <div class="max-w-6xl mx-auto flex items-center justify-center gap-2">
-          <span class="material-symbols-outlined text-[18px] text-secondary-container animate-pulse">local_fire_department</span>
-          <span>⚡ ATENÇÃO: Sessões individuais e gratuitas limitadas a <strong>apenas 5 empresas nesta semana</strong>.</span>
+          <span class="material-symbols-outlined text-[18px] text-secondary-container">groups</span>
+          <span>Sessão Inicial Gratuita de Diagnóstico em <strong>Desenvolvimento de Líderes, Equipes e Cultura Organizacional</strong>.</span>
         </div>
       </div>
 
@@ -49,18 +50,18 @@ export function renderCaptureLandingPage(): string {
         <!-- Hero Hook & Strong Contrast -->
         <div class="text-center max-w-3xl mx-auto mb-12">
           <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container mb-5 shadow-sm border border-secondary/20">
-            <span class="material-symbols-outlined text-[18px] text-primary">trending_up</span>
+            <span class="material-symbols-outlined text-[18px] text-primary">groups</span>
             <span class="font-sans text-xs sm:text-sm font-bold uppercase tracking-wider text-secondary">
-              Marketing Humanizado &amp; Aceleração Comercial
+              Desenvolvimento Humano, Liderança &amp; Equipes
             </span>
           </div>
 
           <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl text-on-surface font-bold leading-[1.15] tracking-tight mb-6">
-            Você Não Precisa Mais Carregar o Peso da Sua Empresa Sozinho(a). Vamos <span class="text-primary italic underline decoration-secondary-container decoration-4">Destravar Suas Vendas</span> e Fortalecer Sua Equipe.
+            Você Não Precisa Mais Carregar Sua Empresa Sozinho(a). Vamos <span class="text-primary italic underline decoration-secondary-container decoration-4">Formar Líderes</span> e Fortalecer Sua Equipe.
           </h1>
 
           <p class="font-body text-base sm:text-lg text-on-surface-variant leading-relaxed">
-            Pare de perder clientes para concorrentes amadores e de queimar dinheiro sem retorno. Em uma conversa individual, acolhedora e 100% prática, identificamos os furos no seu atendimento, na sua presença digital e na sua equipe para gerar resultados reais no seu caixa.
+            Em uma conversa individual, acolhedora e prática, identificamos os gargalos de liderança, comunicação e atendimento da sua empresa ou clínica para construir um time autônomo e comprometido.
           </p>
         </div>
 
@@ -81,48 +82,48 @@ export function renderCaptureLandingPage(): string {
               <ul class="space-y-4 font-body text-sm text-on-surface">
                 <li class="flex items-start gap-3.5 bg-surface-container-lowest p-4 rounded-2xl border border-outline-variant/20 shadow-2xs hover:border-primary/40 transition-colors">
                   <div class="w-10 h-10 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0 mt-0.5">
-                    <span class="material-symbols-outlined text-[22px]">target</span>
-                  </div>
-                  <div>
-                    <strong class="font-sans text-on-surface font-bold block text-sm sm:text-base">Resgate Imediato de Vendas &amp; Orçamentos:</strong>
-                    <span class="text-on-surface-variant text-xs sm:text-sm mt-0.5 block leading-relaxed">
-                      Descubra por que clientes somem no WhatsApp após pedir orçamento e aplique técnicas humanizadas de fechamento para transformar contatos frios em contratos assinados.
-                    </span>
-                  </div>
-                </li>
-
-                <li class="flex items-start gap-3.5 bg-surface-container-lowest p-4 rounded-2xl border border-outline-variant/20 shadow-2xs hover:border-primary/40 transition-colors">
-                  <div class="w-10 h-10 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0 mt-0.5">
-                    <span class="material-symbols-outlined text-[22px]">campaign</span>
-                  </div>
-                  <div>
-                    <strong class="font-sans text-on-surface font-bold block text-sm sm:text-base">Marketing Digital que Vende de Verdade (Sem Ilusão):</strong>
-                    <span class="text-on-surface-variant text-xs sm:text-sm mt-0.5 block leading-relaxed">
-                      Chega de postagens sem engajamento e dinheiro jogado fora em anúncios errados. Estruture sua marca, seu site e suas mídias para atrair quem realmente tem poder de compra.
-                    </span>
-                  </div>
-                </li>
-
-                <li class="flex items-start gap-3.5 bg-surface-container-lowest p-4 rounded-2xl border border-outline-variant/20 shadow-2xs hover:border-primary/40 transition-colors">
-                  <div class="w-10 h-10 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0 mt-0.5">
                     <span class="material-symbols-outlined text-[22px]">groups</span>
                   </div>
                   <div>
-                    <strong class="font-sans text-on-surface font-bold block text-sm sm:text-base">Equipe Motivada que Entrega e Atendimento Humanizado:</strong>
+                    <strong class="font-sans text-on-surface font-bold block text-sm sm:text-base">Alinhamento de Equipes &amp; Fim dos Conflitos Internos:</strong>
                     <span class="text-on-surface-variant text-xs sm:text-sm mt-0.5 block leading-relaxed">
-                      Elimine o estresse de ter que vigiar funcionários o tempo todo. Desenvolva líderes confiáveis, melhore a comunicação e crie uma cultura de acolhimento (inclusive para clínicas, consultórios e hospitais).
+                      Identifique os ruídos de comunicação, reduza o turnover e transforme grupos dispersos em times coesos que entregam sem depender de cobrança constante.
                     </span>
                   </div>
                 </li>
 
                 <li class="flex items-start gap-3.5 bg-surface-container-lowest p-4 rounded-2xl border border-outline-variant/20 shadow-2xs hover:border-primary/40 transition-colors">
                   <div class="w-10 h-10 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0 mt-0.5">
-                    <span class="material-symbols-outlined text-[22px]">map</span>
+                    <span class="material-symbols-outlined text-[22px]">psychology</span>
                   </div>
                   <div>
-                    <strong class="font-sans text-on-surface font-bold block text-sm sm:text-base">Plano de Ação Cirúrgico para o Seu Caixa:</strong>
+                    <strong class="font-sans text-on-surface font-bold block text-sm sm:text-base">Formação de Líderes &amp; Mentoria Executiva:</strong>
                     <span class="text-on-surface-variant text-xs sm:text-sm mt-0.5 block leading-relaxed">
-                      Você sai da conversa com um roteiro claro das prioridades para executar já nesta semana, sem gastar fortunas e com foco em retorno sobre investimento.
+                      Prepare gerentes, supervisores e sucessores para tomar decisões seguras, delegar com clareza e assumir responsabilidades no dia a dia.
+                    </span>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3.5 bg-surface-container-lowest p-4 rounded-2xl border border-outline-variant/20 shadow-2xs hover:border-primary/40 transition-colors">
+                  <div class="w-10 h-10 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[22px]">medical_services</span>
+                  </div>
+                  <div>
+                    <strong class="font-sans text-on-surface font-bold block text-sm sm:text-base">Atendimento Humanizado para Empresas, Clínicas e Saúde:</strong>
+                    <span class="text-on-surface-variant text-xs sm:text-sm mt-0.5 block leading-relaxed">
+                      Crie uma cultura real de acolhimento, empatia e fidelização na recepção e no pós-atendimento — elevando a satisfação de clientes e pacientes.
+                    </span>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-3.5 bg-surface-container-lowest p-4 rounded-2xl border border-outline-variant/20 shadow-2xs hover:border-primary/40 transition-colors">
+                  <div class="w-10 h-10 rounded-xl bg-secondary-container text-primary flex items-center justify-center shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[22px]">add_circle</span>
+                  </div>
+                  <div>
+                    <strong class="font-sans text-on-surface font-bold block text-sm sm:text-base">Apoio Extra em Gestão, Marketing &amp; Digital (Se Precisar):</strong>
+                    <span class="text-on-surface-variant text-xs sm:text-sm mt-0.5 block leading-relaxed">
+                      Quando sua equipe está alinhada, também podemos complementar com consultoria financeira/comercial, marketing digital e desenvolvimento de sites.
                     </span>
                   </div>
                 </li>
@@ -132,9 +133,9 @@ export function renderCaptureLandingPage(): string {
             <!-- Founder Warmth & Authority Card -->
             <div class="p-6 rounded-3xl bg-surface-container-lowest border border-outline-variant/30 shadow-md flex items-center gap-4">
               <img 
-                src="https://lh3.googleusercontent.com/aida/AEtjO1ViwN98phUipWTjs1h33CxD6eRCHKfODDHlTwvjYXY9Tea4syMLMdVIXw-Q4YHEhBxuZSy0q8lyPyVPnXPXY-Oc9Kl_hemejNMv2qE85dm3KDh_cNAXl94FaBgTUbPhRvvDtJM7eai-oWbbGKALqCCaNuYTHNbycEuxbCPvJ6ydIjzSQd4hKb2K7fh-4I1qUKRaIKWjsCwbzJprvNUf2VRv-fuQ0DkNAgWDDD-HSHZyoeiD_UYePSrhLw" 
+                src="${magaliAvatarImg}" 
                 alt="Magali Aidê" 
-                class="w-16 h-16 rounded-full object-cover ring-2 ring-primary/30 shrink-0"
+                class="w-16 h-16 rounded-full object-cover object-top bg-surface-container ring-2 ring-primary/30 shrink-0"
               />
               <div>
                 <p class="font-serif text-sm font-bold text-primary italic">
@@ -170,24 +171,24 @@ export function renderCaptureLandingPage(): string {
                     1. Qual o maior gargalo que você quer destravar hoje? *
                   </label>
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-2" id="capture-challenge-options">
-                    <button type="button" class="capture-choice-btn p-3 rounded-xl border border-outline-variant/30 text-left font-sans text-xs font-semibold bg-surface-container-low hover:border-primary transition-all flex items-center gap-2" data-choice="Atrair clientes qualificados e destravar vendas">
-                      <span class="material-symbols-outlined text-[18px] text-primary">campaign</span>
-                      <span>Mais Clientes &amp; Vendas</span>
-                    </button>
-                    <button type="button" class="capture-choice-btn p-3 rounded-xl border border-outline-variant/30 text-left font-sans text-xs font-semibold bg-surface-container-low hover:border-primary transition-all flex items-center gap-2" data-choice="Criar ou modernizar site institucional ou loja virtual">
-                      <span class="material-symbols-outlined text-[18px] text-primary">devices</span>
-                      <span>Site &amp; Loja Virtual</span>
-                    </button>
-                    <button type="button" class="capture-choice-btn p-3 rounded-xl border border-outline-variant/30 text-left font-sans text-xs font-semibold bg-surface-container-low hover:border-primary transition-all flex items-center gap-2" data-choice="Alinhar equipe, liderança e processos internos">
+                    <button type="button" class="capture-choice-btn p-3 rounded-xl border border-outline-variant/30 text-left font-sans text-xs font-semibold bg-surface-container-low hover:border-primary transition-all flex items-center gap-2" data-choice="Desenvolver líderes, alinhar equipe e melhorar o clima (DHO)">
                       <span class="material-symbols-outlined text-[18px] text-primary">groups</span>
-                      <span>Equipe &amp; Liderança (DHO)</span>
+                      <span>Líderes &amp; Equipes (DHO)</span>
                     </button>
-                    <button type="button" class="capture-choice-btn p-3 rounded-xl border border-outline-variant/30 text-left font-sans text-xs font-semibold bg-surface-container-low hover:border-primary transition-all flex items-center gap-2" data-choice="Atendimento humanizado e gestão para clínicas e saúde">
+                    <button type="button" class="capture-choice-btn p-3 rounded-xl border border-outline-variant/30 text-left font-sans text-xs font-semibold bg-surface-container-low hover:border-primary transition-all flex items-center gap-2" data-choice="Atendimento humanizado e gestão para clínicas e área da saúde">
                       <span class="material-symbols-outlined text-[18px] text-primary">medical_services</span>
                       <span>Clínicas &amp; Área da Saúde</span>
                     </button>
+                    <button type="button" class="capture-choice-btn p-3 rounded-xl border border-outline-variant/30 text-left font-sans text-xs font-semibold bg-surface-container-low hover:border-primary transition-all flex items-center gap-2" data-choice="Mentoria individual, curso de líderes ou palestra in-company">
+                      <span class="material-symbols-outlined text-[18px] text-primary">co_present</span>
+                      <span>Mentoria, Cursos &amp; Palestras</span>
+                    </button>
+                    <button type="button" class="capture-choice-btn p-3 rounded-xl border border-outline-variant/30 text-left font-sans text-xs font-semibold bg-surface-container-low hover:border-primary transition-all flex items-center gap-2" data-choice="Serviços Extras (Finanças, Vendas, Marketing Digital ou Sites)">
+                      <span class="material-symbols-outlined text-[18px] text-primary">add_circle</span>
+                      <span>Extras: Gestão, Marketing &amp; Sites</span>
+                    </button>
                   </div>
-                  <input type="hidden" id="capture-selected-goal" name="selectedGoal" value="Atrair clientes qualificados e destravar vendas" />
+                  <input type="hidden" id="capture-selected-goal" name="selectedGoal" value="Desenvolver líderes, alinhar equipe e melhorar o clima (DHO)" />
                 </div>
 
                 <!-- Personal Info Inputs -->
@@ -245,7 +246,7 @@ export function renderCaptureLandingPage(): string {
                     id="capture-submit-btn"
                     class="w-full py-4 rounded-xl bg-gradient-to-r from-primary via-primary-container to-primary text-on-primary font-sans text-base font-bold shadow-xl hover:shadow-2xl transition-all flex items-center justify-center gap-2 group hover:scale-[1.02]"
                   >
-                    <span>QUERO MINHA SESSÃO ESTRATÉGICA &amp; DESTRAVAR MEU NEGÓCIO</span>
+                    <span>AGENDAR DIAGNÓSTICO DE LIDERANÇA E EQUIPE</span>
                     <span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">bolt</span>
                   </button>
                   <p class="font-body text-[11px] text-center text-on-surface-variant mt-2 flex items-center justify-center gap-1">
@@ -268,7 +269,7 @@ export function renderCaptureLandingPage(): string {
           </div>
           <div class="p-4 rounded-2xl bg-surface-container-low border border-outline-variant/20 flex items-center justify-center gap-3">
             <span class="material-symbols-outlined text-primary text-[24px]">timer</span>
-            <span class="font-sans text-xs sm:text-sm font-bold text-on-surface">Retorno Comercial em até 15 Minutos</span>
+            <span class="font-sans text-xs sm:text-sm font-bold text-on-surface">Retorno Ágil via WhatsApp ou em até 24h</span>
           </div>
           <div class="p-4 rounded-2xl bg-surface-container-low border border-outline-variant/20 flex items-center justify-center gap-3">
             <span class="material-symbols-outlined text-primary text-[24px]">workspace_premium</span>

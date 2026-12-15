@@ -189,13 +189,17 @@ export function renderContactPage(): string {
                   id="contact-subject" 
                   class="w-full h-12 px-4 rounded-xl bg-surface-container-low text-on-surface font-body text-sm border border-transparent focus:border-primary focus:bg-surface-container-lowest focus:ring-4 focus:ring-primary/10 outline-none transition-all"
                 >
-                  <option value="Marketing Digital & Branding">Marketing Digital &amp; Branding</option>
-                  <option value="DHO & Gestão de Pessoas">DHO &amp; Gestão de Pessoas</option>
-                  <option value="Vendas & Treinamento Comercial">Vendas &amp; Treinamento Comercial</option>
-                  <option value="Finanças & Controladoria">Finanças &amp; Controladoria</option>
-                  <option value="Desenvolvimento de Sites & E-commerce">Desenvolvimento de Sites &amp; E-commerce</option>
-                  <option value="Tráfego Pago & Performance">Tráfego Pago &amp; Performance</option>
-                  <option value="Contratação de Palestras">Contratação de Palestras Corporativas</option>
+                  <optgroup label="Foco Principal: Pessoas &amp; Liderança">
+                    <option value="Qualificação de Líderes & Equipes (DHO)">Qualificação de Líderes &amp; Equipes (DHO)</option>
+                    <option value="Atendimento Humanizado para Clínicas e Saúde">Atendimento Humanizado para Clínicas e Saúde</option>
+                    <option value="Mentorias Executivas & de Liderança">Mentorias Executivas &amp; de Liderança</option>
+                    <option value="Cursos de Líderes & Palestras In-Company">Cursos de Líderes &amp; Palestras In-Company</option>
+                  </optgroup>
+                  <optgroup label="Serviços Extras (Complementares)">
+                    <option value="Serviço Extra: Consultoria Financeira & Vendas">Serviço Extra: Consultoria Financeira &amp; Vendas</option>
+                    <option value="Serviço Extra: Marketing Digital & Posicionamento">Serviço Extra: Marketing Digital &amp; Posicionamento</option>
+                    <option value="Serviço Extra: Desenvolvimento de Sites & Lojas">Serviço Extra: Desenvolvimento de Sites &amp; Lojas</option>
+                  </optgroup>
                   <option value="Outros">Outros</option>
                 </select>
               </div>

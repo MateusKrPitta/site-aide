@@ -1,28 +1,28 @@
 export function renderFaqSection(): string {
   const faqs = [
     {
-      q: 'Minha empresa é de pequeno ou médio porte / sou produtor rural. A consultoria é para mim?',
-      a: 'Sim, com certeza! O método da Aidê foi desenhado especificamente para negócios que precisam de resultados práticos e não têm tempo nem dinheiro para desperdiçar com teorias complexas. Atendemos desde pequenos comércios e clínicas até indústrias, redes corporativas e produtores rurais.'
+      q: 'Minha empresa é pequena, média ou do agronegócio. O desenvolvimento de líderes e equipes funciona para nós?',
+      a: 'Sim! Nossa metodologia foi desenhada justamente para empresas reais — de comércios, clínicas e propriedades rurais até redes maiores — que precisam de uma equipe mais comprometida, comunicativa e autônoma, sem burocracia nem teorias distantes da prática.'
     },
     {
-      q: 'Em quanto tempo podemos notar os primeiros resultados de vendas e organização?',
-      a: 'Com a implementação do diagnóstico prévio e das páginas/ações imediatas, muitos clientes experimentam aumento de contatos comerciais qualificados nos primeiros 15 a 30 dias. Na área de finanças e DHO, a clareza e corte de desperdícios ocorrem logo nas primeiras semanas de acompanhamento.'
+      q: 'Qual a diferença entre os programas de DHO/Liderança e os Serviços Extras da Aidê?',
+      a: 'Nosso foco principal é o Desenvolvimento Humano e Organizacional: formação de líderes, qualificação de equipes, atendimento humanizado para empresas e clínicas, mentorias e palestras. Os Serviços Extras (Finanças & Vendas, Marketing Digital e Sites) são soluções complementares que oferecemos quando o cliente também precisa estruturar sua gestão comercial ou presença digital com a mesma confiança.'
     },
     {
-      q: 'Qual a diferença entre criar um site comum e um Site/Landing Page de Alta Conversão da Aidê?',
-      a: 'Sites comuns funcionam apenas como cartões de visita estáticos que ninguém acessa. Nossas páginas de alta conversão são construídas como ferramentas ativas de venda: carregamento em menos de 1.2 segundos, design visual executivo de alta credibilidade, textos persuasivos (copywriting) e botões estrategicamente posicionados para levar o cliente direto para o seu WhatsApp e CRM.'
+      q: 'Os treinamentos e palestras são padronizados ou adaptados à realidade da minha equipe?',
+      a: '100% adaptados. Antes de qualquer curso, workshop in-company ou palestra, fazemos uma escuta ativa com a liderança para entender a cultura, os gargalos de comunicação e as metas da empresa — garantindo aplicação imediata no dia a dia.'
+    },
+    {
+      q: 'Vocês têm experiência específica com clínicas, consultórios, farmácias e hospitais?',
+      a: 'Sim. Temos uma trilha dedicada para a área da saúde focada em atendimento humanizado, empatia, recepção e agendamento eficiente, segurança do paciente, gestão de conflitos e mentoria para médicos, coordenadores e gestores.'
     },
     {
       q: 'O atendimento da Aidê é presencial ou online?',
-      a: 'Trabalhamos no formato híbrido ideal: temos nossa Sede Executiva em Nova Andradina - MS para atendimento presencial e imersões corporativas, e atendemos empresas e propriedades rurais em todo o Brasil através de mentorias e consultoria digital ao vivo.'
+      a: 'Atuamos nos dois formatos: temos sede em Nova Andradina - MS para treinamentos presenciais, imersões in-company e atendimento regional, e também conduzimos mentorias, cursos e consultorias ao vivo online para empresas e líderes de todo o Brasil.'
     },
     {
-      q: 'O que acontece após eu preencher o formulário de diagnóstico gratuito?',
-      a: 'Nossa equipe analisa os dados do seu segmento e desafios. Em até 2 dias úteis (ou menos de 15 minutos via WhatsApp em horário comercial), entraremos em contato com um parecer preliminar e o agendamento da sua Sessão de Imersão sem nenhum compromisso financeiro.'
-    },
-    {
-      q: 'Meus dados e informações financeiras estão protegidos?',
-      a: 'Totalmente. Trabalhamos com cláusulas rigorosas de sigilo comercial e estrita conformidade com a LGPD (Lei Geral de Proteção de Dados). Suas informações financeiras e cadastrais nunca são compartilhadas com terceiros.'
+      q: 'Como funciona o primeiro contato após eu solicitar o diagnóstico?',
+      a: 'Após preencher o formulário, nossa equipe analisa o seu cenário e retorna em até 24h úteis (ou na hora via WhatsApp em horário comercial) para agendar uma conversa inicial gratuita e sem compromisso.'
     }
   ];
 
@@ -36,10 +36,10 @@ export function renderFaqSection(): string {
             Dúvidas Frequentes
           </span>
           <h2 class="font-serif text-3xl sm:text-4xl text-on-surface font-bold mb-3">
-            Perguntas Comuns sobre Nossas Soluções
+            Perguntas Comuns sobre Nossa Atuação
           </h2>
           <p class="font-body text-sm sm:text-base text-on-surface-variant">
-            Tudo o que você precisa saber para tomar uma decisão segura e transparente para a sua empresa.
+            Clareza total sobre como desenvolvemos líderes, equipes e soluções sob medida para o seu negócio.
           </p>
         </div>
 
@@ -67,11 +67,11 @@ export function renderFaqSection(): string {
         <!-- Still have questions box -->
         <div class="mt-10 p-6 rounded-2xl bg-surface-container flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left border border-outline-variant/30">
           <div>
-            <h4 class="font-sans text-base font-bold text-on-surface">Ainda tem alguma dúvida específica?</h4>
-            <p class="font-body text-xs text-on-surface-variant">Fale diretamente com nossa consultoria agora mesmo.</p>
+            <h4 class="font-sans text-base font-bold text-on-surface">Ainda tem alguma dúvida específica sobre sua equipe?</h4>
+            <p class="font-body text-xs text-on-surface-variant">Converse diretamente com a nossa equipe pelo WhatsApp.</p>
           </div>
           <a 
-            href="https://wa.me/5567996763435?text=Olá,%20tenho%20uma%20dúvida%20sobre%20os%20serviços%20da%20Aidê!" 
+            href="https://wa.me/5567996763435?text=Olá,%20tenho%20uma%20dúvida%20sobre%20os%20programas%20de%20desenvolvimento%20de%20líderes%20e%20equipes%20da%20Aidê!" 
             target="_blank" 
             rel="noopener" 
             class="px-5 py-2.5 rounded-xl bg-primary-container text-on-primary font-sans text-xs sm:text-sm font-bold hover:bg-primary transition-all flex items-center gap-2 shrink-0 shadow-sm"
@@ -96,7 +96,6 @@ export function initFaqEvents(): void {
 
       const isHidden = answer?.classList.contains('hidden');
 
-      // Close other open faqs
       document.querySelectorAll('.faq-answer').forEach(ans => ans.classList.add('hidden'));
       document.querySelectorAll('.faq-icon').forEach(ic => (ic as HTMLElement).style.transform = 'rotate(0deg)');
 

@@ -3,34 +3,34 @@ export function renderHowItWorks(): string {
     {
       number: '01',
       bgClass: 'bg-primary-container text-on-primary',
-      title: 'Diagnóstico Prévio',
-      description: 'Escolha a sua área de interesse e preencha o formulário rápido de diagnóstico com os pontos de atenção da sua empresa.',
+      title: 'Diagnóstico Inicial',
+      description: 'Você compartilha os principais desafios da sua equipe, liderança ou empresa no formulário rápido ou direto no WhatsApp.',
       icon: 'fact_check',
-      tag: 'Preenchimento online ágil'
+      tag: 'Online e sem compromisso'
     },
     {
       number: '02',
       bgClass: 'bg-secondary text-on-secondary',
-      title: 'Contato em até 48h',
-      description: 'Em até dois dias úteis nossa equipe entrará em contato para conferir suas informações e agendar o primeiro encontro executivo.',
+      title: 'Retorno em até 24h Úteis',
+      description: 'Nossa equipe entra em contato rapidamente (ou na hora via WhatsApp em horário comercial) para agendar sua conversa inicial.',
       icon: 'schedule',
-      tag: 'Agilidade garantida'
+      tag: 'Atendimento ágil e humano'
     },
     {
       number: '03',
       bgClass: 'bg-tertiary-container text-on-tertiary',
-      title: 'Sessão de Imersão',
-      description: 'Primeiro encontro direcionado a entender melhor as suas necessidades, gargalos operacionais e metas imediatas.',
+      title: 'Sessão de Escuta & Imersão',
+      description: 'Mergulhamos na cultura, rotina e metas do seu negócio para identificar exatamente onde desenvolver líderes e pessoas.',
       icon: 'psychology',
-      tag: 'Escuta ativa e estratégica'
+      tag: 'Análise sob medida'
     },
     {
       number: '04',
       bgClass: 'bg-primary text-on-primary',
-      title: 'Proposta Sob Medida',
-      description: 'Apresentação da proposta com escopo detalhado, orçamento claro e designação da equipe especialista responsável pela execução.',
+      title: 'Plano de Ação Personalizado',
+      description: 'Apresentamos uma proposta clara de treinamentos, mentoria ou consultoria (e serviços extras, se necessário), com cronograma definido.',
       icon: 'verified',
-      tag: 'Escopo claro sem surpresas'
+      tag: 'Escopo transparente'
     }
   ];
 
@@ -40,9 +40,9 @@ export function renderHowItWorks(): string {
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 lg:mb-16 gap-6">
           <div>
             <span class="inline-block px-3.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-sans text-xs font-bold uppercase tracking-widest mb-3">Processo Transparente</span>
-            <h2 class="font-serif text-2xl sm:text-4xl text-on-surface font-bold">Como Funciona o Nosso Atendimento?</h2>
+            <h2 class="font-serif text-2xl sm:text-4xl text-on-surface font-bold">Como Funciona o Nosso Acompanhamento?</h2>
             <p class="font-body text-base sm:text-lg text-on-surface-variant mt-2 max-w-2xl">
-              Um método estruturado em 4 etapas para individualizar a solução exata para o seu negócio e acelerar os seus resultados.
+              Nada de fórmulas engessadas. Seguimos 4 etapas simples para desenhar o desenvolvimento ideal para os seus líderes e equipes.
             </p>
           </div>
           <a 
@@ -50,7 +50,7 @@ export function renderHowItWorks(): string {
             class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-secondary-container text-on-secondary-container font-sans text-sm font-bold hover:bg-secondary hover:text-on-secondary transition-all shadow-sm shrink-0 self-start md:self-auto"
             data-nav
           >
-            <span>Tenho Interesse</span>
+            <span>Agendar Diagnóstico</span>
             <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
           </a>
         </div>

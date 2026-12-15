@@ -1,6 +1,7 @@
 export interface SolutionArea {
   id: string;
   pillarNumber: string;
+  tier: 'core' | 'extra';
   title: string;
   subtitle: string;
   description: string;
